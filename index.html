@@ -4,13 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>H3vn Creative</title>
+<meta name="description" content="H3vn Creative is a studio from Buenos Aires building tools, objects and experiences with rigor and wonder.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="H3vn Creative">
+<meta property="og:description" content="Rigor and wonder.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=Ibarra+Real+Nova:ital,wght@0,400;0,500;1,400;1,500&display=swap">
 <link rel="stylesheet" href="/styles/main.css">
 </head>
 <body>
 
 <!-- HEADER -->
 <header id="hdr">
-  <a href="#" class="h-logo">H3VNCREATIVE</a>
+  <a href="#" class="h-logo">H3VN</a>
   <nav class="h-nav">
     <a href="#feed">Index</a>
     <a href="#manifesto">About</a>
@@ -18,11 +27,11 @@
   </nav>
 </header>
 
-<!-- HERO with INK RIPPLE -->
+<!-- HERO -->
 <section class="hero" id="heroArea">
-  <canvas id="rippleCanvas"></canvas>
+  <canvas id="gradientCanvas" aria-hidden="true"></canvas>
   <div class="hero-content">
-    <div class="hero-logo">H3VN</div>
+    <div class="hero-logo">H<span class="hero-logo-num">3</span>VN</div>
     <div class="hero-sub">Creative</div>
   </div>
   <div class="hero-scroll">Scroll</div>
@@ -40,15 +49,14 @@
 
 <!-- MANIFESTO -->
 <div class="manifesto" id="manifesto">
-  <blockquote>"I have always imagined that Paradise will be a kind of library."</blockquote>
-  <cite>— Jorge Luis Borges</cite>
-</div>
-
-<!-- CTA -->
-<div class="cta-section" id="contact">
-  <h2>Write the next page</h2>
-  <p>We're looking for collaborators, dreamers, and builders who believe in the coexistence of rigor and wonder.</p>
-  <!-- <a href="mailto:hello@h3vn.studio" class="cta-btn">hello@h3vn.studio</a> -->
+  <blockquote lang="es">«Todo lenguaje es un alfabeto de símbolos cuyo ejercicio presupone un pasado que los interlocutores comparten»</blockquote>
+  <cite lang="es">— Jorge Luis Borges, <em>El Aleph</em></cite>
+  <!-- CTA como pie de la cita -->
+  <div class="manifesto-caption" id="contact">
+    <h2>Write the next page</h2>
+    <p>We're looking for collaborators, dreamers, and builders who believe in the coexistence of rigor and wonder.</p>
+    <!-- <a href="mailto:hello@h3vn.studio" class="cta-btn">hello@h3vn.studio</a> -->
+  </div>
 </div>
 
 <!-- FOOTER -->
@@ -59,7 +67,7 @@
     <a href="#">X</a>
     <a href="#">LinkedIn</a>
   </div>
-  <div class="f-copy">© 2026 H3vn Creative</div>
+  <div class="f-copy">© 2026 H3vn Creative · Buenos Aires</div>
 </footer>
 
 <script src="/scripts/main.js"></script>
